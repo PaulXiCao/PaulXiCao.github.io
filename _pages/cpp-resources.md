@@ -82,6 +82,11 @@ Mostly related to learning C++.
 - [prettify gcc error messages](https://gcc-explorer.com/)
 - [SIMD visualizer](https://piotte13.github.io/SIMD-Visualiser/#/)
 
+
+### Std 
+
+- [cppstat](cppstat.org]
+
 ### CMake-specific
 
 - [C++ CMake repository template](https://github.com/TheLartians/ModernCppStarter)
