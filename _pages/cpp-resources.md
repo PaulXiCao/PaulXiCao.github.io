@@ -85,7 +85,7 @@ Mostly related to learning C++.
 
 ### Std 
 
-- cppstat.org
+- [cppstat.org](https://cppstat.org)
 
 ### CMake-specific
 
