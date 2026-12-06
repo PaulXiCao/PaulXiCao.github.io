@@ -36,6 +36,7 @@ exclude:
   - scripts
   - vendor
   - README.md
+  - AGENTS.md
 
 collections_dir: collections
 
